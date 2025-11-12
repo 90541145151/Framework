@@ -1,0 +1,22 @@
+# StellarCSS Framework 🌟
+
+## Description
+**StellarCSS** is a lightweight, customizable CSS framework built using Sass.  
+It provides consistent styles for common HTML elements and includes utility classes for fast styling.
+
+---
+
+## 🧩 Features
+- Sass-based architecture using partials
+- Custom theme with variables
+- Styled Buttons, Forms, and Tables
+- Utility classes for margin, padding, text, and color
+
+---
+
+## ⚙️ Installation
+1. Clone or download the repository.
+2. Link the compiled CSS file in your HTML:
+
+```html
+<link rel="stylesheet" href="css/style.css">

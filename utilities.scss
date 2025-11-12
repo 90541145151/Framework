@@ -1,0 +1,30 @@
+// =========================
+// UTILITIES
+// =========================
+
+// Margin
+.m-1 { margin: 0.5rem; }
+.m-2 { margin: 1rem; }
+.m-3 { margin: 2rem; }
+
+// Padding
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 2rem; }
+
+// Text
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-bold { font-weight: bold; }
+.text-light { font-weight: 300; }
+.text-uppercase { text-transform: uppercase; }
+
+// Colors
+.text-primary { color: $primary-color; }
+.text-secondary { color: $secondary-color; }
+.text-danger { color: $danger-color; }
+.bg-primary { background-color: $primary-color; color: white; }
+.bg-secondary { background-color: $secondary-color; color: white; }
+.bg-danger { background-color: $danger-color; color: white; }

@@ -1,0 +1,26 @@
+// =========================
+// BASE STYLES
+// =========================
+body {
+  font-family: $font-stack;
+  font-size: $base-font-size;
+  color: $text-color;
+  background-color: $background-color;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $primary-color;
+  font-weight: $heading-font-weight;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: $spacing-unit;
+}
+
+a:hover {
+  color: $secondary-color;
+}

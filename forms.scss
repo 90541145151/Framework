@@ -1,0 +1,27 @@
+// =========================
+// FORMS
+// =========================
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: $border-radius;
+  font-size: 1rem;
+  font-family: $font-stack;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: $primary-color;
+  outline: none;
+}
